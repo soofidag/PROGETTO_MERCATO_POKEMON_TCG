@@ -5,7 +5,6 @@
 
 Il progetto analizza il mercato secondario europeo delle carte collezionabili Pokémon (Pokémon TCG), con l'obiettivo di individuare i fattori che maggiormente influenzano il prezzo delle carte su Cardmarket, considerando quotazioni in euro e carte non gradate.
 
-Dopo una fase preliminare di test sull'espansione Scarlatto e Violetto 151, l'analisi è stata estesa al catalogo raccolto tramite le API e i database di TCGdex.
 
 Il dataset comprende 415 espansioni e oltre 62.200 record iniziali, ridotti a 58.308 record validi dopo il processo di data cleaning.
 
