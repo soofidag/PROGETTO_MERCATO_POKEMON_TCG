@@ -112,7 +112,3 @@ Machine Learning e Clustering.
 
 Tutti i componenti hanno collaborato alla progettazione e realizzazione della presentazione finale su Canva.
 
-## 8. Stato del progetto
-
-La repository viene aggiornata progressivamente con il codice, i risultati e la documentazione finale.# PROGETTO_MERCATO_POKEMON_TCG
-
