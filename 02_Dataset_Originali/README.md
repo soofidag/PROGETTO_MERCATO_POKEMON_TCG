@@ -22,12 +22,12 @@ https://drive.google.com/drive/folders/1LON9A5F0xXyU5fmuoHgNLMPB0Npx_jg9?usp=sha
 
 ## Accesso ai dati
 
-I dataset sono archiviati nella cartella Google Drive del progetto e vengono utilizzati dai notebook Google Colab.
+I dataset originali e puliti sono archiviati nel Google Drive condiviso del progetto e non sono inclusi nella repository GitHub.
 
-Per eseguire i notebook è necessario disporre dei dataset originali e puliti. Chi non ha accesso alla cartella Drive condivisa può utilizzare i file presenti nel repository oppure ricreare i dataset eseguendo il primo notebook (`01_Raccolta_Dati_Pokemon_TCG.ipynb`).
+Per eseguire i notebook è quindi necessario disporre dei dataset. Chi non ha accesso alla cartella Google Drive condivisa può generarli autonomamente eseguendo il primo notebook (`01_Raccolta_Dati_Pokemon_TCG.ipynb`).
 
-La raccolta dei dati avviene tramite le API di TCGdex e richiede circa 2 ore per completare il recupero di tutte le espansioni e delle relative carte.
+Il notebook raccoglie i dati tramite le API di TCGdex e ricostruisce i dataset originali e puliti. Il processo completo richiede circa 2 ore.
 
-Una volta generati, i dataset vengono salvati nel proprio Google Drive e possono essere utilizzati per eseguire i notebook successivi.
+I file generati vengono salvati nel proprio Google Drive e possono essere utilizzati per eseguire i notebook successivi.
 
-È importante mantenere la struttura delle cartelle prevista dal progetto oppure aggiornare nel codice i percorsi di accesso ai file.
+È necessario mantenere la struttura delle cartelle prevista dal progetto oppure aggiornare nel codice i relativi percorsi di accesso ai file.
