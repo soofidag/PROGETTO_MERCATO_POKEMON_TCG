@@ -14,11 +14,11 @@ I dati comprendono:
 
 ## Archiviazione
 
-I file originali sono conservati su Google Drive e non vengono caricati direttamente su GitHub.
+I file originali, data la dimensione, sono conservati su Google Drive e non vengono caricati direttamente su GitHub.
 
 **Link alla cartella Google Drive:**
 
-[INSERIRE QUI IL LINK ALLA CARTELLA CONDIVISA]
+https://drive.google.com/drive/folders/1LON9A5F0xXyU5fmuoHgNLMPB0Npx_jg9?usp=sharing
 
 ## Accesso ai dati
 
