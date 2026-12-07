@@ -3,7 +3,17 @@
 Questa cartella contiene i notebook Python sviluppati tramite Google Colab per la raccolta, la preparazione e l'analisi dei dati relativi al mercato delle carte Pokémon TCG.
 
 I notebook seguono le diverse fasi del progetto e utilizzano i dataset salvati nelle cartelle dedicate di Google Drive.
+## Apertura dei notebook in Google Colab
 
+I notebook possono essere aperti direttamente in Google Colab tramite i seguenti collegamenti:
+
+- [01_Raccolta_Dati_Pokemon_TCG.ipynb](https://colab.research.google.com/github/soofidag/PROGETTO_MERCATO_POKEMON_TCG/blob/main/04_Codice_Python/01_Raccolta_Dati_Pokemon_TCG.ipynb)
+- [02_Analisi_Esplorativa_Pokemon_TCG.ipynb](https://colab.research.google.com/github/soofidag/PROGETTO_MERCATO_POKEMON_TCG/blob/main/04_Codice_Python/02_Analisi_Esplorativa_Pokemon_TCG.ipynb)
+- [03_Machine_Learning_Pokemon_TCG.ipynb](https://colab.research.google.com/github/soofidag/PROGETTO_MERCATO_POKEMON_TCG/blob/main/04_Codice_Python/03_Machine_Learning_Pokemon_TCG.ipynb)
+
+Per modificare ed eseguire un notebook, è possibile crearne una copia nel proprio Google Drive tramite Google Colab.
+
+Per eseguire correttamente le analisi è necessario collegare il proprio Google Drive e configurare i percorsi dei dataset. Chi non dispone dei dataset può generarli eseguendo il primo notebook, che raccoglie i dati tramite le API di TCGdex in circa 2 ore.
 ## Notebook
 
 ### 01_Raccolta_Dati_Pokemon_TCG.ipynb
