@@ -66,8 +66,8 @@ Confronto delle prestazioni dei modelli, analisi degli errori e interpretazione 
 
 I dataset originali e quelli elaborati sono conservati su Google Drive.
 
-- Dataset originali: [INSERIRE LINK DRIVE]
-- Dataset puliti: [INSERIRE LINK DRIVE]
+- Dataset originali: https://drive.google.com/drive/folders/1LON9A5F0xXyU5fmuoHgNLMPB0Npx_jg9?usp=sharing
+- Dataset puliti: https://drive.google.com/drive/folders/14dshGPmhBF7V2plmdL1WBFxIHu5LDZ-2?usp=sharing
 
 I notebook accedono ai dati tramite Google Colab e il collegamento a Google Drive.
 
