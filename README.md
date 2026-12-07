@@ -116,5 +116,4 @@ Tutti i componenti hanno collaborato alla progettazione e realizzazione della pr
 ## 8. Stato del progetto
 
 La repository viene aggiornata progressivamente con il codice, i risultati e la documentazione finale.# PROGETTO_MERCATO_POKEMON_TCG
-# Pokémon TCG Price Analysis — Analisi del Mercato Italiano e Inglese (Cardmarket)
 
