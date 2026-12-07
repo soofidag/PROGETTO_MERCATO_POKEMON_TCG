@@ -16,4 +16,4 @@ I risultati comprendono:
 
 I grafici e le tabelle vengono generati dai notebook Python e salvati su Google Drive.
 
-Una selezione dei risultati principali viene caricata anche su questa repository GitHub.
+Si è deciso di caricare anche su questa repository GitHub.
