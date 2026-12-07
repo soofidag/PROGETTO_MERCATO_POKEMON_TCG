@@ -15,11 +15,11 @@ I principali file generati durante la pulizia comprendono:
 
 ## Archiviazione
 
-I file sono conservati su Google Drive e non vengono caricati direttamente su GitHub.
+I file, data la dimensione, sono conservati su Google Drive e non vengono caricati direttamente su GitHub.
 
 **Link alla cartella Google Drive:**
 
-[INSERIRE QUI IL LINK ALLA CARTELLA CONDIVISA]
+https://drive.google.com/drive/folders/14dshGPmhBF7V2plmdL1WBFxIHu5LDZ-2?usp=drive_link
 
 ## Utilizzo
 
